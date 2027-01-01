@@ -1,0 +1,42 @@
+{
+  "allgemein": {
+    "d_ab": 6, "d_auf": 6, "d_warm": 0.7, "e_gross": 1, "g_boss": 10, "g_gross": 3, "g_klein": 0.7, "g_mini": 1,
+    "g_mittel": 1.4, "gelaender": 1, "held": 3.5, "k_fern": 70, "k_flach": 0, "k_fov": 45, "k_min": 12, "k_nah": 36,
+    "k_voll": 60, "kopf_gross": 1, "lauf_lang": 2.3, "lauf_ueber": 0.2, "m_abstand": 3, "m_alt": 0.3, "m_an": 1, "m_defekt": 0,
+    "m_dick": 0.05, "m_farb": 0.25, "m_form": 3, "m_hell": 0.05, "m_hoch": 0.3, "m_k": 5200, "m_lang": 1.4, "m_rohr": 1,
+    "m_ton": 150, "m_unten": 0.1, "m_vor": 0, "m_weit": 4, "mauer_dick": 1, "mauer_hoch": 3, "neigen": 1, "ohne_kopf": 5.2,
+    "r_breit": 1, "r_hell": 2.5, "r_nach": 1, "s_breit": 0.2, "s_eigen": 0, "s_feuer": 1, "s_hell": 1, "s_nach": 0.17,
+    "s_streu": 0.09, "s_tempo": 24, "s_ton": 29, "s_wild": 0.35, "schleim": 10, "schraeg": 1, "schwenk": 11, "sockel_breit": 1.7,
+    "sockel_hoch": 3, "soldat": 2
+  },
+  "nacht": {
+    "alien_licht": 0.6, "alien_ton": 93, "alien_weit": 1.2, "belichtung": 1, "dunkel": 0.4, "dunkel_fig": 0.15, "dunkel_hoch": 1, "gluehen": 1.4,
+    "held_licht": 0.22, "himmel": 0.35, "kontrast": 1, "kunst": 1, "l_ab": 1, "l_auf": 0.09, "l_dauer": 1, "l_einschlag": 1,
+    "l_explosion": 1, "l_feuer": 1, "l_muendung": 1, "l_rail": 1, "leuchten": 2.2, "licht_fig": 0.4, "licht_kraft": 4.2, "licht_oben": 0.22,
+    "licht_satt": 0.45, "licht_weit": 1, "nebel": 1.5, "rand": 0.45, "saettigung": 1, "schatten_kraft": 1, "sonne": 0.2, "sonne_dreh": -52,
+    "sonne_hoch": 28, "sonne_k": 10000, "tiefe": 1.8, "u_licht": 0.45, "umg_k": 11000, "umgebung": 0.9, "umriss": 0.38
+  },
+  "tag": {
+    "alien_licht": 0.2, "alien_ton": 93, "alien_weit": 1, "belichtung": 1, "dunkel": 0.2, "dunkel_fig": 0.05, "dunkel_hoch": 1, "gluehen": 0.7,
+    "held_licht": 0.22, "himmel": 1.1, "kontrast": 1, "kunst": 0, "l_ab": 1, "l_auf": 0.09, "l_dauer": 1, "l_einschlag": 1,
+    "l_explosion": 1, "l_feuer": 1, "l_muendung": 1, "l_rail": 1, "leuchten": 2.2, "licht_fig": 0.4, "licht_kraft": 4.2, "licht_oben": 0.22,
+    "licht_satt": 0.45, "licht_weit": 1, "nebel": 0.5, "rand": 0.35, "saettigung": 1, "schatten_kraft": 1, "sonne": 0.5, "sonne_dreh": -52,
+    "sonne_hoch": 52, "sonne_k": 6500, "tiefe": 1.8, "u_licht": 0, "umg_k": 6500, "umgebung": 1.5, "umriss": 0.38
+  },
+  "tuerme": {
+    "atomwerfer": {"muend": 4},
+    "belagerung": {"muend": 4},
+    "brandfalle": {"knall": 4},
+    "flammenwerfer": {"gross": 1.25, "ton": -6},
+    "geschuetz": {"hell": 2, "tempo": 0.5},
+    "granatgatling": {"bogen": 0.15},
+    "haubitze": {"muend": 4},
+    "inferno": {"gross": 1.25, "ton": -6},
+    "kettengeschuetz": {"hell": 2, "tempo": 0.5},
+    "laser": {"gross": 1.25, "ton": -6},
+    "napalmfalle": {"knall": 4},
+    "rotationsgeschuetz": {"hell": 2, "tempo": 0.5},
+    "singularitaet": {"knall": 4},
+    "sturmgeschuetz": {"hell": 2, "tempo": 0.5}
+  }
+}

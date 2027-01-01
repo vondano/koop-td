@@ -1,0 +1,3 @@
+Toene des Spiels
+- Rohmaterial: "Sci-Fi Sounds" von Kenney (www.kenney.nl), CC0. Dazu Synthese aus werkzeug/klaenge.py.
+Alles darf ohne Nennung auch in verkauften Spielen benutzt werden.

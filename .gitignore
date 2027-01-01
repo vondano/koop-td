@@ -1,0 +1,26 @@
+# Godot: wird beim Öffnen neu erzeugt
+.godot/
+.import/
+*.translation
+
+# Exporte und gepackte Fassungen
+build/
+export/
+*.exe
+*.pck
+*.x86_64
+*.zip
+*.tar.gz
+
+# Zugangsdaten für Exporte (Signaturen)
+export_credentials.cfg
+*.keystore
+
+# Spielprotokolle, Python, Betriebssystem
+*.jsonl
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
